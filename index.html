@@ -1,17 +1,65 @@
 <!DOCTYPE html>
-<html>
-   <head>
-      <title>Título de mi página web</title>
-   </head>
-   <body>
-      <header>
-         <h1>Titular principal de la página</h1>
-      </header>
-      <main>
-         <h2>Primer Subtítulo de la página</h2>
-         <p>Primer párrafo</p>
-      </main>
-      <footer>
-      </footer>
-   </body>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Mi Página Web</title>
+</head>
+<body>
+    <!-- Encabezado -->
+    <header id="encabezado">
+        <h1></h1>
+    </header>
+
+    <!-- Menú de navegación -->
+    <nav>
+        <ul>
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#sobre">Sobre Nosotros</a></li>
+            <li><a href="#mapa">Mapa</a></li>
+            <li><a href="#video">Video</a></li>
+        </ul>
+    </nav>
+
+    <!-- Sección de inicio -->
+    <section id="inicio">
+        <h2>Inicio</h2>
+        <p>Bienvenido a mi página web.</p>
+    </section>
+
+    <!-- Sección con texto e imagen -->
+    <section id="sobre" class="contenido">
+        <h2>Sobre Nosotros</h2>
+        <img src="wisetree.webp" alt="El wisetree">
+        <p>El arbol de la sabiduría.</p>
+        <p>Visita <a href="https://meme.fandom.com/es/wiki/Wise_Mystical_Tree" target="_blank">el enlace</a> para más información.</p>
+    </section>
+
+    <!-- Sección con mapa -->
+    <section id="mapa">
+      <h2>Ubicación</h2>
+      <iframe 
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d115273.8487573295!2d26.7041!3d66.5039!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x442b4e6b16b1f905%3A0xec8f8e1b0d6e8a0!2sUrho%20Kekkonen%20National%20Park%2C%20Finland!5e0!3m2!1ses!2ses!4v1234567890" 
+          width="600" 
+          height="450" 
+          style="border:0;" 
+          allowfullscreen>
+      </iframe>
+  </section>
+
+    <!-- Sección con video -->
+    <section id="video">
+        <h2>Video</h2>
+        <iframe 
+            src="https://www.youtube.com/embed/wv969vgqwDw" 
+            width="560" 
+            height="315">
+        </iframe>
+    </section>
+
+    <!-- Pie de página -->
+    <footer>
+        <p>&copy; 2025 Mi Sitio Web</p>
+        <p>Contacto: pablosigma@gmail.com</p>
+    </footer>
+</body>
 </html>
